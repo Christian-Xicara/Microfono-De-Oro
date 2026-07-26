@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace que la página sea responsive (se adapte a móviles y tablets) -->
+    <title>Micrófono de Oro - Eurovision</title>
+    <link rel="stylesheet" href="styles/style1.css">
+    <link rel="icon" type="image/png" href="images/Favicon.png"> <!-- Establece el favicon -->
+</head>
+<body>
+    <div class="header">
+        <nav>
+            <div class="nav-container">
+                <div class="logo">
+                    <div class="logo-icon"> <!-- Contiene el logo con imagen y texto -->
+                    <img src="images/MicrofonoDeOro.png" alt="Logo Micrófono de Oro" class="logo-image">
+                </div>
+                    <div class="logo-text">MICRÓFONO DE ORO</div>
+                </div>
+                <ul class="nav-links"> <!-- Lista de enlaces de navegación -->
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#" onclick="goToWinners()">Ganadores</a></li> <!-- Ejecuta funciones JavaScript al hacer clic -->
+                    <li><a href="#" onclick="goToPresentaciones()">Presentaciones</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="hero-section">
+            <h1 class="hero-title">EUROVISION SONG CONTEST</h1>
+            <p class="hero-subtitle">El festival de música más grande de Europa</p>
+            <div class="hero-image">
+                <img src="images/Banner.jpg" alt="Eurovision Banner" class="banner-img">
+            </div>
+        </div>
+
+        <div class="content-area"> <!-- Contenedor principal para todo el contenido informativo -->
+            <h1>Bienvenido al Festival de Eurovisión</h1>
+            <p>Descubre la historia, como funciona, sus reglas, los ganadores y las presentaciones más icónicas del concurso musical más grande de Europa.</p>
+            <div class="custom-section">
+                <h3>Los orígenes de Eurovisión</h3>
+                <p>El Festival de la Canción de Eurovisión comenzó como un experimento técnico en la transmisión televisiva: la transmisión en vivo, simultánea y transnacional que Europa ha estado viendo durante casi 70 años era a fines de la década de 1950 una maravilla.</p>
+
+                <p>El primer Festival de la Canción de Eurovisión se celebró el 24 de mayo de 1956 y vio competir a siete naciones: Países Bajos, Suiza, Bélgica, Alemania, Francia, Luxemburgo e Italia. Austria y Dinamarca quisieron participar, pero no cumplieron con la fecha límite, y el Reino Unido envió sus disculpas ya que estaban ocupados con su propio concurso ese año.</p>
+                <img src="images/Index1.jpg" alt="Eurovisión" class="section-image">
+            </div>
+            <div class="custom-section"> <!-- Contenedor para cada sección temática -->
+                <p>En la primera edición, cada país presentó dos canciones, triunfando la suiza Lys Assia con su segunda canción Refrain; el número en francés le fue mejor que su primera cancioncilla, Das alte Karussell.</p>
+            
+                <p>A lo largo de los años, el formato ha evolucionado hasta convertirse en el espectacular espectáculo de una semana, que supera los límites, tecnológicamente innovador y que disfrutamos hoy en día... pero, ¿cómo surgió el Festival de la Canción de Eurovisión?</p>
+            
+                <p>Cuando se introdujeron los servicios de televisión en la mayoría de los países europeos a mediados del siglo XX, la Unión Europea de Radiodifusión (UER) creó la Red de Eurovisión en 1954 para el intercambio y la producción de programas de televisión comunes, con el fin de aumentar de manera rentable el material de programación de las organizaciones nacionales de radiodifusión.</p>
+
+                <p>La propuesta para Eurovision Network había venido de Marcel Bezençon, el director general de la Swiss Broadcasting Corporation. Pero la idea del Festival de la Canción de Eurovisión vendría de la RAI. La organización nacional de radiodifusión italiana comenzó a prestar servicios regulares de televisión en enero de 1954, aunque las primeras emisiones experimentales de televisión en Italia se habían producido en Turín en 1934.</p>
+
+                <p>El programa más popular y exitoso que produciría Eurovision Network sería su homónimo: el Festival de la Canción de Eurovisión. Después de que Eurovision Network emitiera sus primeros programas en 1954 en Bélgica, Dinamarca, Francia, Italia, los Países Bajos, Suiza, el Reino Unido y (lo que entonces era) Alemania Occidental, se produjeron discusiones en la UER sobre cómo sus coproducciones podrían hacerse más entretenidas y espectaculares.</p>
+                <img src="images/Fundador.jpg" alt="Eurovisión" class="section-image">
+            </div>
+
+            <div class="custom-section">
+                <h3>Cómo funciona el Festival de la Canción de Eurovisión</h3>
+                <p>El Festival de la Canción de Eurovisión es una competición de composición de canciones televisada internacionalmente, organizada por la Unión Europea de Radiodifusión y con participantes elegidos por los organismos de radiodifusión miembros de la UER que representan a sus países de toda Europa y más allá.</p>
+
+                <p>Cada emisora participante tiene hasta mediados de marzo para elegir una canción y un artista para interpretarla. La canción y el artista pueden ser seleccionados a través de un programa (o espectáculos) de selección nacional televisado, un proceso interno o por cualquier otro medio que decidan.A continuación, los participantes compiten en el Festival de la Canción de Eurovisión, que tradicionalmente se celebra en mayo.</p>
+
+                <p>El formato del Concurso comprende tres espectáculos en vivo: la Primera Semifinal (martes por la noche), la Segunda Semifinal (jueves por la noche) y la Gran Final (un sábado por la noche espectacular).</p>
+
+                <p>Las emisoras participantes trabajan arduamente para preparar los actos que se clasificarán para las semifinales del programa, con la esperanza de obtener un boleto para la Gran Final del sábado por la noche, donde se unirán a las llamadas "Cinco Grandes" emisoras y a la emisora anfitriona (generalmente la emisora de la nación que ganó el año anterior).</p>
+
+                <p>Los "Cinco Grandes" son los organismos de radiodifusión participantes de Francia, Alemania, Italia, España y el Reino Unido, el grupo de países que, a través de sus organismos de radiodifusión, realizan la mayor contribución financiera a la organización del Concurso.</p>
+  
+                <p>En cada espectáculo, después de que se hayan interpretado todas las canciones, cada país dará dos conjuntos de puntos (1, 2, 3, 4, 5, 6, 7, 8, 10 y 12) a sus canciones favoritas; Un set es dado por un jurado de cinco profesionales de la industria musical de ese país, y un set dado por los espectadores que ven el programa en ese país. Los espectadores pueden votar por teléfono, SMS y a través de la aplicación oficial.</p>
+
+                <p>En las Semifinales, solo pueden votar los países que participaron en ese programa específico, y los de los países no participantes, el "Resto del Mundo", (junto con 2 o 3 de los "Cinco Grandes" que ya están en la Gran Final), mientras que en la Gran Final, todos los países participantes y el "Resto del Mundo" pueden votar. Además, en las semifinales solo se otorgan puntos de televoto de la audiencia y cuentan para la calificación: las puntuaciones del jurado se conservan con fines de respaldo.</p>
+                <img src="images/Votos.jpg" alt="Eurovisión" class="section-image">
+            </div>
+
+            <div class="custom-section">
+                <h3>Reglas</h3>
+                <p>1. Las canciones deben ser originales y no tener más de 3 minutos de duración</p>
+                <p>2. Las voces principales deben ser interpretadas en vivo</p>
+                <p>3. No más de 6 artistas pueden subir al escenario durante una actuación</p>
+
+                <h4>SELECCIÓN DE LAS CANCIONES</h4>
+                <p>Cada canción que compita en el ESC será seleccionada a través de una selección nacional que será organizada por cada Emisora Participante. La selección nacional se organiza bajo la exclusiva responsabilidad de la emisora participante en cuestión.</p>
+
+                <h4>REQUISITOS DE LAS CANCIONES</h4>
+                <p>Las canciones (letras y composiciones musicales) presentadas para representar al país de cada Emisora Participante en el CES deben ser originales y no deben haber sido publicadas y/o interpretadas públicamente en parte o en su totalidad antes del 1 de septiembre de 2024 (la "Fecha de Lanzamiento").</p>
+                
+                <p>En caso de que la canción presentada se haya puesto a disposición del público, por ejemplo, pero no se haya limitado a, en plataformas de video en línea, redes sociales o bancos de datos (semi) accesibles al público y/o se haya interpretado públicamente, por ejemplo, pero no limitado a conciertos, antes de la Fecha de Lanzamiento, el Emisor Participante debe informar al Supervisor Ejecutivo del ESC, quien tendrá autoridad para evaluar si la canción sigue siendo elegible para participar en el Concurso.</p>
+
+                <img src="images/Resultados.png" alt="Eurovisión" class="section-image">
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script> <!-- Conecta el archivo JavaScript que contiene las funciones interactivas -->
+</body>
+</html>
